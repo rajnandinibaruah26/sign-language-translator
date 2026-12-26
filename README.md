@@ -56,6 +56,14 @@ sign-language-translator/
 - **`ENTER`:** Speak assembled sentence aloud
 - **`C`:** Clear text
 - **`ESC`:** Quit
+## Live Video Call Captions (Google Meet, Zoom & Teams)
+`inference.py` outputs a dedicated **`Sign Language Call Feed`** window with semi-transparent subtitle overlays alongside your local control HUD:
+1. Run `python inference.py`.
+2. In **OBS Studio**, add **Window Capture** → select `[python.exe]: Sign Language Call Feed` → press `Ctrl + F` to fit to screen.
+3. Click **Start Virtual Camera** in OBS.
+4. Select **`OBS Virtual Camera`** as your camera in Google Meet, Zoom, or Microsoft Teams.
+
+Use **`S`** to toggle the hand skeleton overlay on the call and **`B`** to toggle call captions on/off.
 
 ## Retraining on Custom Signs
 ```bash
